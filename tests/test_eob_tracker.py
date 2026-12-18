@@ -1,5 +1,3 @@
-import os
-import tempfile
 from eob_tracker import (
     DEFAULT_STORAGE,
     add_eob,

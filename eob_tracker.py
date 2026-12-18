@@ -147,7 +147,7 @@ def build_parser():
     parent = argparse.ArgumentParser(add_help=False)
     parent.add_argument(
         "--storage",
-        default=None,
+        default=str(DEFAULT_STORAGE),
         help="path to the local JSON storage file (default: eobs.json)",
     )
 
@@ -176,7 +176,7 @@ def main(argv=None):
     parser = build_parser()
     args = parser.parse_args(argv)
 
-    path = args.storage if getattr(args, "storage", None) else storage_path()
+    path = Path(args.storage)
 
     if args.command == "add":
         entry = add_eob(

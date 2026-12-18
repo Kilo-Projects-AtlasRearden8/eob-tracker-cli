@@ -2,3 +2,4 @@ __pycache__/
 *.pyc
 .eob-tracker/
 .env
+eobs.json
